@@ -835,7 +835,7 @@ http://aflaxtv.xyz:8080/F33848/cbd9779b/306486
 #EXTGRP:CHANNEL | HBO GRUB
 #EXTVLCOPT:network-caching=300
 #EXTVLCOPT:http-reconnect=true
-http://aflaxtv.xyz:8080/F33848/cbd9779b/306483
+http://aflaxtv.xyz:8080/F33848/cbd9779b/298535
 #EXTINF:-1 tvg-id="Cinemax" tvg-name="Cinemax" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg9A6Z16NaoyhEZo1DqnMAb4Hb2XLd4noHy6qygzoEHh8qwleuUclbwSk0e3-UCNmFX5ws9hR1ni9oOdh8YFa1nzzvbUD5Jc1GDCK8hMsuA_kjzcUsWjKej5S-ABWg0z3jKuFpVZLukglUcHtgjTG_Gix7YfOzPCoowbWPqzCCuCiy0GR-TuJstXe5BbriG/s320/CINEMAX.jpg" group-title="CHANNEL | HBO GRUB",Cinemax HD
 #EXTGRP:CHANNEL | HBO GRUB
 #EXTVLCOPT:network-caching=300
@@ -3375,8 +3375,7 @@ http://dnsvod.com:8080/Jpg2210233/Rk8zS5x9kQ/165666.m3u8
 http://dnsvod.com:8080/Jpg2210233/Rk8zS5x9kQ/165665.m3u8
 #EXTINF:-1 tvg-id= "SPOTV HD - [Channel 427].id" tvg-url="https://www.bevy.be/bevyfiles/indonesia.xml" tvg-logo="https://www.visionplus.id/images/repository/957/49957-SNAPSHOT-l.png" group-title="CHANNEL | SPORTS",SpoTV
 #EXTGRP:CHANNEL | SPORTS
-#EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
-http://124.222.153.240/kakaotv/get_channel.php?channel=spotv|User-Agent=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/112.0.0.0 Safari/537.36&Cookie=spotv_replace_cookie
+http://aflaxtv.xyz:8080/F33848/cbd9779b/165105
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.visionplus.id/images/repository/960/49960-SNAPSHOT-l.png" group-title="CHANNEL | SPORTS", SpoTV 2
 #EXTGRP:CHANNEL | SPORTS
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -5039,7 +5038,7 @@ https://bintangstreaming.my.id/connect/index.m3u8?channel=bri2&type=m3u8
 # ==================== LIVE | MotoGP ====================
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.visionplus.id/images/repository/960/49960-SNAPSHOT-l.png" group-title="LIVE | MotoGP", SpoTV 2
 #EXTGRP:LIVE | MotoGP
-http://filexott.uk:8080/live/ahsan627/62627288292/302215.ts
+http://aflaxtv.xyz:8080/F33848/cbd9779b/298506
 #EXTINF:-1 group-title="LIVE | MotoGP" tvg-id="" tvg-logo="https://i.pinimg.com/236x/8d/0c/a0/8d0ca0d8cb4240dfae2b0655f0bf81d5.jpg", CH 1
 #EXTGRP:LIVE | MotoGP
 #KODIPROP:inputstream.adaptive.license_type=clearkey
