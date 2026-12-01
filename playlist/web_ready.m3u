@@ -35,6 +35,10 @@ https://khano.nng.cloudns.us/live/m3u8/id/3254f236ad3e872.m3u8
 #EXTINF:-1 tvg-id="PeopleAreAwesome.us" tvg-logo="https://i.pinimg.com/236x/40/00/c3/4000c3a554dcd4c1ad19133cdbc83a3d.jpg" group-title="CHANNEL | ENTERTAINMENT",PEOPLE AWESOME (SD)
 #EXTGRP:CHANNEL | ENTERTAINMENT
 https://jukin-peopleareawesome-2-ca.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/40/00/c3/4000c3a554dcd4c1ad19133cdbc83a3d.jpg" group-title="CHANNEL | ENTERTAINMENT",MBC MSR
+#EXTGRP:CHANNEL | ENTERTAINMENT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:90.0) Gecko/20100101 Firefox/90.0
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0aabf0e583495c68/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/c3/78/07/c378078588b3b9d7329a1bebdadb40f4.jpg" group-title="CHANNEL | ENTERTAINMENT",MCOT
 #EXTGRP:CHANNEL | ENTERTAINMENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/127.0.6533.103 Mobile Safari/537.36
@@ -71,6 +75,9 @@ https://live.obslivestream.com/canal8/tracks-v1a1/mono.m3u8
 #EXTGRP:CHANNEL | ENTERTAINMENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/127.0.6533.103 Mobile Safari/537.36
 https://639bc5877c5fe.streamlock.net/tv5hdlive/tv5hdlive/chunklist_w877293702.m3u8
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/40/00/c3/4000c3a554dcd4c1ad19133cdbc83a3d.jpg" group-title="CHANNEL | ENTERTAINMENT", AL HADATH
+#EXTGRP:CHANNEL | ENTERTAINMENT
+https://shd-gcp-live.edgenextcdn.net/live/bitmovin-hadath/2ff87ec4c2f3ede35295a20637d9f8fd/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/f1/f6/58/f1f6583310f3cbbb81df430a9244e2a0.jpg" group-title="CHANNEL | ENTERTAINMENT",5 MINUTE CRAFTS
 #EXTGRP:CHANNEL | ENTERTAINMENT
 https://rakutenaa-soul-5mincraftenglish-rakuten-du9p7.amagi.tv/playlist/rakutenAA-soul-5mincraftenglish-rakuten/playlist.m3u8
@@ -80,6 +87,10 @@ https://rakutenaa-soul-5mincraftenglish-rakuten-du9p7.amagi.tv/playlist/rakutenA
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+#EXTINF:-1 group-title="CHANNEL | FIRSTMEDIA", refresh="10", type="live",tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/trans7.png", Trans 7
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 #EXTINF:0 tvg-id="" tvg-name="" tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/nettv.png" group-title="CHANNEL | FIRSTMEDIA",MDTV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
@@ -88,6 +99,14 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h223/01.m3u8
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/cnnindo.png" group-title="CHANNEL | FIRSTMEDIA",CNN Indonesia HD
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0, AppleWebKit/537.36 (KHTML, like Gecko), Chrome/[Version], and Safari/537.36
+https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/cnbcindo.png" group-title="CHANNEL | FIRSTMEDIA",CNBC Indonesia
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0, AppleWebKit/537.36 (KHTML, like Gecko), Chrome/[Version], and Safari/537.36
+https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/metrotv.png" group-title="CHANNEL | FIRSTMEDIA",METRO TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
@@ -140,6 +159,10 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8?xtreami
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/rodjatv.png" group-title="CHANNEL | FIRSTMEDIA",RODJA TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://rodjatv.com/rodjatv/live.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/surautv.png" group-title="CHANNEL | FIRSTMEDIA",SURAU TV
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+https://flv.intechmedia.net/live/ch3.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/tv9nu.png" group-title="CHANNEL | FIRSTMEDIA",TV 9
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
@@ -150,8 +173,14 @@ https://mic.siar.us/mic/live/playlist.m3u8
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 https://mediapackage-sky-hgtv-source.fullscreen.nz/index_1.m3u8
+#EXTINF:-1, group-title="CHANNEL | FIRSTMEDIA" tvg-id="tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/lovenature.png",Love Nature
+#EXTGRP:CHANNEL | FIRSTMEDIA
+https://bamus-lovenature-lg.amagi.tv/720p-cc/index.m3u8
 
 # ==================== CHANNEL | HBO GRUB ====================
+#EXTINF:-1 tvg-id="HBOAsia.sg@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhymujyAECHfcuKP56qnRXI5pq9JI6qTRZMeZULLKw1HH5fZ9yD2Jtmu8tHL2WLLQ__20MXaaAV5vMAHgGpW1zi6o0pSHFlErb4GBr0i5TS5en4qAUmrcBpO-NNA3Ec79ZuPwgAYKDvh7HI35d9Ld63zCGYH8tXLflFWikOWgqfxXRPuHIAcVZo9_rDHYw_/s320/hbo.jpg" group-title="CHANNEL | HBO GRUB",HBO
+#EXTGRP:CHANNEL | HBO GRUB
+https://filexott.uk:8443/live/ahsan627/62627288292/302248.ts
 #EXTINF:-1 tvg-id="HBOHitsAsia.sg@SD" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/epgs/guide.xml" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHHpq7_E-p6wu7ScmI4Kij6yc2QxWHNiUeYtZzQyosSEjchTHBbWCLd31j2xyO_5LJ4-8BJGXjcOJcmK2WY8GNIIBCWHUTvgeFCwH1qC0x5JSXjyw3AWZeXl1oVb-nkHOkVB1mfLFshdMjjOALBquxvNDJ7_IIXq1nOvh-E-PpnnQvDCz1zZMwq7ydJ-IC/s320/hboHITS.jpg" group-title="CHANNEL | HBO GRUB",HBO Hits
 #EXTGRP:CHANNEL | HBO GRUB
 https://filexott.uk:8443/live/ahsan627/62627288292/302250.ts
@@ -248,6 +277,9 @@ https://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/f2/95/cc/f295cc1b6543904e3db5d450a8749577.jpg" group-title="CHANNEL | KNOWLEDGE", Naturescape
 #EXTGRP:CHANNEL | KNOWLEDGE
 https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/f7ed86a4-b8ac-38e0-a745-710077a95be6/3291200/manifest.m3u8
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/3b/72/82/3b7282aecb9f260f2c5f3f3479f9bfa6.jpg" group-title="CHANNEL | KNOWLEDGE",Love Nature us
+#EXTGRP:CHANNEL | KNOWLEDGE
+https://bamus-lovenature-lg.amagi.tv/720p-cc/index.m3u8
 #EXTINF:-1 tvg-id="GBBB1000005IO" tvg-name="REAL WILD" tvg-logo="https://iili.io/JpsBB8Q.jpg" group-title="CHANNEL | KNOWLEDGE", Real Wild
 #EXTGRP:CHANNEL | KNOWLEDGE
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwild-tcl/playlist.m3u8
@@ -272,6 +304,9 @@ https://rt-rtd.rttv.com/dvr/rtdoc/playlist_4500Kb.m3u8
 #EXTINF:-1 group-title="CHANNEL | KNOWLEDGE" tvg-logo="https://i.pinimg.com/736x/2a/f4/2d/2af42d69f5c404e6b15307603480209f.jpg",Safari tv
 #EXTGRP:CHANNEL | KNOWLEDGE
 https://j78dp346yq5r-hls-live.5centscdn.com/safari/live.stream/playlist.m3u8
+#EXTINF:-1 group-title="CHANNEL | KNOWLEDGE" tvg-logo="https://i.pinimg.com/736x/2a/f4/2d/2af42d69f5c404e6b15307603480209f.jpg",Taste Aust
+#EXTGRP:CHANNEL | KNOWLEDGE
+https://hncfree-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="CHANNEL | KNOWLEDGE" tvg-logo="https://i.pinimg.com/736x/2a/f4/2d/2af42d69f5c404e6b15307603480209f.jpg",Tru tv
 #EXTGRP:CHANNEL | KNOWLEDGE
 https://linear-188.frequency.stream/dist/glewedtv/188/hls/master/playlist.m3u8
@@ -403,6 +438,9 @@ https://times-ott-live.akamaized.net/moviesnow_wv_drm/index.mpd
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/f9/b7/b3/f9b7b354bb25f663857676f6c2ca6cd7.jpg" group-title="CHANNEL | MOVIES", CINEDAY LITE
 #EXTGRP:CHANNEL | MOVIES
 https://cc-hqw8u5r1nshjc.akamaized.net/scheduler/scheduleMaster/352.m3u8
+#EXTINF:-1 group-title="CHANNEL | MOVIES" tvg-logo="https://i.pinimg.com/236x/27/96/59/279659295ba98bd77a309df47c913c8e.jpg",FLIK
+#EXTGRP:CHANNEL | MOVIES
+https://filexott.uk:8443/live/ahsan627/62627288292/302244.ts
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/b7/82/48/b782485663b8d0601566a07b77786b14.jpg" group-title="CHANNEL | MOVIES", MIRAMAX
 #EXTGRP:CHANNEL | MOVIES
 https://linear-798.frequency.stream/mt/plex/798/hls/master/playlist.m3u8
@@ -414,9 +452,10 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-hersphere-lgu
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 
 # ==================== CHANNEL | MUSIC ====================
-#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/f4/da/e7/f4dae73a83285c760172bfbde4654fd9.jpg", TRACE URBAN
+#EXTINF:-1 tvg-logo="https://i1-e.pinimg.com/736x/f7/0b/94/f70b946b35f548af781a983c4f43f414.jpg" group-title="CHANNEL | MUSIC",IMTV
 #EXTGRP:CHANNEL | MUSIC
-https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://5bf7b725107e5.streamlock.net/imtv/imtv/playlist.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/f4/da/e7/f4dae73a83285c760172bfbde4654fd9.jpg", TRACE LATINA
 #EXTGRP:CHANNEL | MUSIC
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8
@@ -453,9 +492,6 @@ https://qwest-jazz-plex.amagi.tv/480p-cc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/0a/bb/68/0abb686367050be889ae561c802ab999.jpg" group-title="CHANNEL | MUSIC",SPIN
 #EXTGRP:CHANNEL | MUSIC
 https://bec-spin-1-us.plex.wurl.tv/3000.m3u8
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/2d/3b/79/2d3b793e97082e00f96277bafb9d72b6.jpg" group-title="CHANNEL | MUSIC",CMC
-#EXTGRP:CHANNEL | MUSIC
-https://cmc-ono.amagi.tv/playlist720_p.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/11/72/2d/11722d719ce9b01523d5c37f2f5752c1.jpg", 4KURD
 #EXTGRP:CHANNEL | MUSIC
 https://4kuhls.persiana.live/hls/stream.m3u8
@@ -634,6 +670,10 @@ https://stream.skynewsarabia.com/hls/sna.m3u8
 https://khano.nng.cloudns.us/live/m3u8/ns/0a8c23a12b66e1b.m3u8
 
 # ==================== CHANNEL | RELIGI ====================
+#EXTINF:-1 tvg-id="Muhammadiyah TV" tvg-name="Muhammadiyah TV" tvg-logo="https://warningfm.github.io/v3/img/evrRgFH.png?v=1.0.0.1" group-title="CHANNEL | RELIGI", TV MU
+#EXTGRP:CHANNEL | RELIGI
+#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="TV9.NU.id" group-title="CHANNEL | RELIGI" ch-number="29" tvg-logo="https://www.visionplus.id/images/repository/601/601-LOGO-m.png",TV9
 #EXTGRP:CHANNEL | RELIGI
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
@@ -798,6 +838,9 @@ https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Sportpt3.
 #EXTINF:-1 tvg-id="SPORT.TV5.HD.pt" tvg-name="PT: Sport TV 5 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/85b1b813eeaec60854f25192a7d9519c.png" group-title="CHANNEL | SPORTS",PT: Sport TV 4 HD
 #EXTGRP:CHANNEL | SPORTS
 https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Sportpt4.m3u8
+#EXTINF:-1 tvg-id="Sport.TV.6.HD.pt" tvg-name="PT: Sport TV 6 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-11/adc5a80016d265446beedb25b16f1610.png" group-title="CHANNEL | SPORTS",PT: Sport TV 6 HD
+#EXTGRP:CHANNEL | SPORTS
+https://filexott.uk:8443/live/ahsan627/62627288292/316806.ts
 #EXTINF:-1 tvg-id="Sport.TV.NBA.pt" tvg-name="PT: Sport TV NBA HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-02/45d618d3296d49449610eccddda0f2b3.png" group-title="CHANNEL | SPORTS",PT: Sport TV NBA HD
 #EXTGRP:CHANNEL | SPORTS
 https://filexott.uk:8443/live/ahsan627/62627288292/316807.ts
@@ -888,6 +931,9 @@ https://filexott.uk:8443/live/ahsan627/62627288292/304014.ts
 #EXTINF:-1 tvg-id="sporttv3.pt" tvg-name="AL: Supersport 3 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-05/dd3c9c967ec530a8b19978ca6aac4588.png" group-title="CHANNEL | SPORTS",AL: Supersport 3 HD
 #EXTGRP:CHANNEL | SPORTS
 https://filexott.uk:8443/live/ahsan627/62627288292/304015.ts
+#EXTINF:-1 tvg-id="sporttv4.pt" tvg-name="AL: Supersport 4 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2020-07/e0c350049cb9584a4a13c63aaf405857.png" group-title="CHANNEL | SPORTS",AL: Supersport 4 HD
+#EXTGRP:CHANNEL | SPORTS
+https://filexott.uk:8443/live/ahsan627/62627288292/304016.ts
 #EXTINF:-1 tvg-id="sporttv5.pt" tvg-name="AL: Supersport 5 HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2022-04/c6be34175b71784909e9493c29135344.png" group-title="CHANNEL | SPORTS",AL: Supersport 5 HD
 #EXTGRP:CHANNEL | SPORTS
 https://filexott.uk:8443/live/ahsan627/62627288292/304017.ts
@@ -909,6 +955,9 @@ https://raw.githubusercontent.com/ali-fajar/Hub-Sports/refs/heads/main/Tnt4.m3u8
 #EXTINF:-1 tvg-id="463026" tvg-name="UK: TNT Sports 5 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC9oe3edDiex4gNlSNsnEGueETMFDm8Pm9OA&s" group-title="CHANNEL | SPORTS",UK: TNT Sports 5 HD
 #EXTGRP:CHANNEL | SPORTS
 https://filexott.uk:8443/live/ahsan627/62627288292/495262.ts
+#EXTINF:-1 tvg-id="463021" tvg-name="UK: TNT Sports 9 HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC9oe3edDiex4gNlSNsnEGueETMFDm8Pm9OA&s" group-title="CHANNEL | SPORTS",UK: TNT Sports 9 HD
+#EXTGRP:CHANNEL | SPORTS
+https://filexott.uk:8443/live/ahsan627/62627288292/495266.ts
 #EXTINF:-1 tvg-id="" tvg-name="UK: UFC Fight PASS HD" tvg-logo="http://s3.i3ns.net:2052/cs/etc/blank-icon.png" group-title="CHANNEL | SPORTS",UK: UFC Fight PASS HD
 #EXTGRP:CHANNEL | SPORTS
 https://filexott.uk:8443/live/ahsan627/62627288292/495267.ts
@@ -927,6 +976,9 @@ https://filexott.uk:8443/live/ahsan627/62627288292/301899.ts
 #EXTINF:-1 group-title="CHANNEL | SPORTS" tvg-logo="https://ia802305.us.archive.org/16/items/red-bull-tv-logo_202107/RedBullTV-logo.jpg", Red Bull TV
 #EXTGRP:CHANNEL | SPORTS
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Tennis Channel" tvg-logo="https://i.imgur.com/tsljAnY.png" group-title="CHANNEL | SPORTS",Tennis Channel
+#EXTGRP:CHANNEL | SPORTS
+https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1Y2FEcy8zMHpQcHhDRE9RN2k0TS9hd0NQMzlEMzhCMExoQkYwWDN0RUkyMA
 
 # ==================== LIVE | BADMINTON 2026 ====================
 #EXTINF:-1 tvg-id="BULUTANGKISTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/7/7c/CHINA_MASTERS.png" group-title="LIVE | BADMINTON 2026",COURT 2
@@ -942,6 +994,9 @@ https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 #EXTINF:-1 tvg-id="" tvg-name="Fox 503 FHD" tvg-logo="https://www.lyngsat.com/logo/tv/ff/fox-sports-503-us-au.png" group-title="LIVE | GOLF",Fox 503 FHD
 #EXTGRP:LIVE | GOLF
 https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1ZUF5SnFyZFFRNDdvdjNrRjVET1AyZnF5OW9WUUtCTnFraDYrbnV4NVlEZA
+#EXTINF:-1 tvg-id="" tvg-name="HK NOW GOLF 3 HD" tvg-logo="s:1:/images/_PFPECAfduyBrBSxQu9ZP9s_Z9DJRPZksDgL-URax0uw5gC3DBJu80xxn3y_Wf9j.jpg" group-title="LIVE | GOLF",HK NOW GOLF 3 HD
+#EXTGRP:LIVE | GOLF
+https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1VVNYdVhzVUxmcGUyWWJOcmlrMlJuQUZTeGs1VVBCb3JwOHFRbFJpZFNRZQ
 #EXTINF:-1 tvg-id="" tvg-name="HK NOW GOLF 2 FHD" tvg-logo="s:1:/images/VmWzBFtnrvZybBSoEbFNL-P6g08KIEJwopm3QAkITBsKSYpvVbpfw7YuKWh9wuePXZGhN60M7-cZ8gSz2ZiDAHOvHnE_9obG0jVUCBV0-Cs.jpg" group-title="LIVE | GOLF",HK NOW GOLF 2 FHD
 #EXTGRP:LIVE | GOLF
 https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1YzdYbTgrMlM5TUtkVVQzcG9CRUxYUmdIeGE5bFBmdXQzQjkzKzFVeFhCNg
@@ -960,9 +1015,6 @@ https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1VXBDaytNWU94Wm45SWhMRS9VWDd
 #EXTINF:-1 tvg-id="" tvg-name="EX-YU: Sport KLUB GOLF HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2023-08/913be3dd5506bb664db6b276ae3131be.png" group-title="LIVE | GOLF",EX-YU: Sport KLUB GOLF HD
 #EXTGRP:LIVE | GOLF
 https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1UmZlWnA1VzlQYkFFRUZCMVltTGxlU1pycFhlUTNEcmdyb2ZiUTlaY296WA
-#EXTINF:-1 tvg-id="" tvg-name="US: GOLF Channel / NBC GOLF HD" tvg-logo="http://s3.i3ns.net:2052/portal/picon/2021-07/5164471a041a09ae2a58dbfc5978f766.png" group-title="LIVE | GOLF",US: GOLF Channel / NBC GOLF HD
-#EXTGRP:LIVE | GOLF
-https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1YXJaT2g5dWxHV29LZmhSMENVRlpMczlrMlhUTVlycUpvUUl0S0wzVTVBcw
 #EXTINF:-1 tvg-id="" tvg-name="NL | Ziggo Sport GOLF HD" tvg-logo="https://i.imgur.com/VJy6Mjs.png" group-title="LIVE | GOLF",NL | Ziggo Sport GOLF HD
 #EXTGRP:LIVE | GOLF
 https://filexott.uk:8443/ZERaQVUzcWl0U1lQdnFqVWtKU3p1UU5rVnRNdGErdDYyVDJUSlBJUkhhYUNibm1Dc0F6SDlQSXUzYWFCeEdQZQ
