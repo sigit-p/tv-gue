@@ -28,9 +28,10 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 https://cdn.nng.cloudns.us/live/m3u8/id/cdd283c9d3d43b6.m3u8
 #EXTINF:-1 tvg-logo="https://iptvsystem.my.id/img/sctv.png" group-title="CHANNEL | INDONESIA",SCTV HD
 #EXTGRP:CHANNEL | INDONESIA
+#EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://nextgenz.my.id/event/pidio/play.mpd?id=204&type=dash
+https://vidio.dopaminetv.my.id/vidio/204/index.mpd
 #EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-logo="https://iili.io/JMp3WNV.png" group-title="CHANNEL | INDONESIA",DAAI TV
 #EXTGRP:CHANNEL | INDONESIA
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
@@ -95,7 +96,7 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h223/index.m3u8?app_type=web&userid=li
 #EXTVLCOPT:http-referrer=https://m.vidio.com/
 #EXTVLCOPT:http-origin=https://m.vidio.com
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; Google TV Streamer Build/UTT3.240625.001.K5; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/130.0.6723.60 Mobile Safari/537.36
-https://nextgenz.my.id/event/pidio/play.mpd?id=782&type=dash
+https://vidio.dopaminetv.my.id/vidio/782/index.mpd
 #EXTINF:-1 tvg-id="ANTV.id" tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/antv.png" group-title="CHANNEL | INDONESIA",ANTV HD
 #EXTGRP:CHANNEL | INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
