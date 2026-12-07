@@ -87,6 +87,10 @@ https://rakutenaa-soul-5mincraftenglish-rakuten-du9p7.amagi.tv/playlist/rakutenA
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1
 https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
+#EXTINF:-1 group-title="CHANNEL | FIRSTMEDIA", refresh="10", type="live",tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/trans7.png", Trans 7
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 #EXTINF:-1 group-title="CHANNEL | FIRSTMEDIA" tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/transtv.png",Trans TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
@@ -99,6 +103,14 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h223/01.m3u8
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/cnnindo.png" group-title="CHANNEL | FIRSTMEDIA",CNN Indonesia HD
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0, AppleWebKit/537.36 (KHTML, like Gecko), Chrome/[Version], and Safari/537.36
+https://video.detik.com/livecnn/smil:cnntv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/cnbcindo.png" group-title="CHANNEL | FIRSTMEDIA",CNBC Indonesia
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0, AppleWebKit/537.36 (KHTML, like Gecko), Chrome/[Version], and Safari/537.36
+https://video.detik.com/livecnbc/smil:cnbctv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/metrotv.png" group-title="CHANNEL | FIRSTMEDIA",METRO TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
@@ -151,10 +163,6 @@ https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8?xtreami
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/rodjatv.png" group-title="CHANNEL | FIRSTMEDIA",RODJA TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://rodjatv.com/rodjatv/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/surautv.png" group-title="CHANNEL | FIRSTMEDIA",SURAU TV
-#EXTGRP:CHANNEL | FIRSTMEDIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://flv.intechmedia.net/live/ch3.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/tv9nu.png" group-title="CHANNEL | FIRSTMEDIA",TV 9
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
@@ -206,6 +214,14 @@ https://ali-m-l.cztv.com/channels/lantian/channel002/1080p.m3u8
 #EXTGRP:CHANNEL | INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:101.0) Gecko/20100101 Firefox/101.0
 https://op-group1-densxvisionhd-1.dens.tv/h/h207/02.m3u8
+#EXTINF:-1 tvg-id="Trans TV" tvg-name="Trans TV - Server 2" tvg-logo="https://raw.githubusercontent.com/iplist-dev/Ch/refs/heads/main/transtv.png" ch-number="6" group-title="CHANNEL | INDONESIA",Trans TV
+#EXTGRP:CHANNEL | INDONESIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TRANS 7" tvg-logo="https://raw.githubusercontent.com/iplist-dev/Ch/refs/heads/main/trans7.png" group-title="CHANNEL | INDONESIA", TRANS 7
+#EXTGRP:CHANNEL | INDONESIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
+https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="DAAITV.id@SD" tvg-logo="https://iili.io/JMp3WNV.png" group-title="CHANNEL | INDONESIA",DAAI TV
 #EXTGRP:CHANNEL | INDONESIA
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
@@ -228,10 +244,6 @@ https://tvstreamcast.com/indonesiana.m3u8
 https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8
 
 # ==================== CHANNEL | KIDS ====================
-#EXTINF:-1 tvg-id="VTV.id" tvg-logo="https://object-streamo.emonaja.com/img/vtv.png" tvg-url="https://raw.githubusercontent.com/apistech/project/refs/heads/main/ApisTECH.xml" group-title="CHANNEL | KIDS", VTV
-#EXTGRP:CHANNEL | KIDS
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36
-https://flv.intechmedia.net/live/ch107.m3u8
 #EXTINF:-1 tvg-id="" tvg-logo="https://iili.io/d2tKoyQ.jpg" group-title="CHANNEL | KIDS", DISNEY CHANNEL
 #EXTGRP:CHANNEL | KIDS
 https://raw.githubusercontent.com/ali-fajar/PUISI-CINTA/refs/heads/main/823765.m3u8
@@ -409,9 +421,10 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00353-lionsgatestudio-hersphere-lgu
 https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 
 # ==================== CHANNEL | MUSIC ====================
-#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/f4/da/e7/f4dae73a83285c760172bfbde4654fd9.jpg", TRACE URBAN
+#EXTINF:-1 tvg-logo="https://i1-e.pinimg.com/736x/f7/0b/94/f70b946b35f548af781a983c4f43f414.jpg" group-title="CHANNEL | MUSIC",IMTV
 #EXTGRP:CHANNEL | MUSIC
-https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://5bf7b725107e5.streamlock.net/imtv/imtv/playlist.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/f4/da/e7/f4dae73a83285c760172bfbde4654fd9.jpg", TRACE LATINA
 #EXTGRP:CHANNEL | MUSIC
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8
@@ -1004,9 +1017,6 @@ https://dtacmuar-my.sharepoint.com/personal/mubi2_dtacmuar_onmicrosoft_com/_layo
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/gPbM0MK8CP8A174rmUwGsADNYKD.jpg" group-title="VOD FILM SERIES",Transformers Rise of the Beasts (2023)
 #EXTGRP:VOD FILM SERIES
 https://dtacmuar-my.sharepoint.com/personal/mubi1_dtacmuar_onmicrosoft_com/_layouts/15/download.aspx?share=EcAJylKp-lJHjruL1NeU72YBdd5K1WdhpuM_CtHDP1qjfQ
-#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg" group-title="VOD FILM SERIES",The Marvels (2023)
-#EXTGRP:VOD FILM SERIES
-https://dtacmuar-my.sharepoint.com/personal/mubi2_dtacmuar_onmicrosoft_com/_layouts/15/download.aspx?share=EZsU2aGpZc5Bhe07RBqI7NoBoY4iWSwWCx7nGXgU-kwXBQ
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/NNxYkU70HPurnNCSiCjYAmacwm.jpg" group-title="VOD FILM SERIES",Mission Impossible 7 Dead Reckoning Part One (2023)
 #EXTGRP:VOD FILM SERIES
 https://dtacmuar-my.sharepoint.com/personal/sitamil_dtacmuar_onmicrosoft_com/_layouts/15/download.aspx?share=EbxvKpEsif5ErT7iCyJhNmgBQLw2o7ceQx48_vjOd8vD3A
