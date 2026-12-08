@@ -23,7 +23,9 @@ https://bintangstreaming.my.id/connect/index.m3u8?channel=bri1&type=m3u8
 https://bintangstreaming.my.id/connect/index.m3u8?channel=bri2&type=m3u8
 #EXTINF:-1 tvg-logo="https://cdns.klimg.com/bola.net/library/upload/24/2025/12/1280x720/bri-super-league-log_49d0e29.jpg" group-title="LIVE | LIGA TARKAM", BRI 3
 #EXTGRP:LIVE | LIGA TARKAM
-https://live2.jorvakstreamcache.com/live/channel7.m3u8
+#EXTVLCOPT:network-caching=300
+#EXTVLCOPT:http-reconnect=true
+http://line.4k-beast.top/ehZZtoP2AZdmcJJ/llCtpHFoxt/1505849
 #EXTINF:-1 tvg-logo="https://cdns.klimg.com/bola.net/library/upload/24/2025/12/1280x720/bri-super-league-log_49d0e29.jpg" group-title="LIVE | LIGA TARKAM", BRI 4
 #EXTGRP:LIVE | LIGA TARKAM
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
