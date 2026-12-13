@@ -639,36 +639,30 @@ http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2751
 #EXTINF:-1 tvg-id="" tvg-name="|SPORTS| STAR SPORTS TAMIL" tvg-logo="http://logo.ottcst.info/STARSPORTSTAMIL.png" group-title="CHANNEL | SPORTS",|SPORTS| STAR SPORTS TAMIL
 #EXTGRP:CHANNEL | SPORTS
 http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/2750
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT 1" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT 1
+#EXTINF:-1 tvg-id="ziggosport.nl" tvg-name="|NL| ZIGGO SPORT HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORT.png" group-title="CHANNEL | SPORTS",|NL| ZIGGO SPORT HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090592.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT 2" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT 2
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/80
+#EXTINF:-1 tvg-id="ziggosportvoetbal.nl" tvg-name="|NL| ZIGGO SPORT 2 HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORT.png" group-title="CHANNEL | SPORTS",|NL| ZIGGO SPORT 2 HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090591.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT 3" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT 3
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/79
+#EXTINF:-1 tvg-id="ziggosportgolf.nl" tvg-name="|NL| ZIGGO SPORT 3 HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORT.png" group-title="CHANNEL | SPORTS",|NL| ZIGGO SPORT 3 HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090590.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT 4" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT 4
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/76
+#EXTINF:-1 tvg-id="ziggosportracing.nl" tvg-name="|NL| ZIGGO SPORT 4 HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORT.png" group-title="CHANNEL | SPORTS",|NL| ZIGGO SPORT 4 HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090589.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT 5" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT 5
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/77
+#EXTINF:-1 tvg-id="ziggosportselect.nl" tvg-name="|NL| ZIGGO SPORT 5 HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORT.png" group-title="CHANNEL | SPORTS",|NL| ZIGGO SPORT 5 HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090588.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT 6" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT 6
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/78
+#EXTINF:-1 tvg-id="ziggosportselect.nl" tvg-name="|NL| ZIGGO SPORT 6 HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORTSELECT.png" group-title="CHANNEL | SPORTS",|NL| ZIGGO SPORT 6 HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090587.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT EXTRA" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-extra-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT EXTRA
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/580806
+#EXTINF:-1 tvg-id="ziggosportextra1.nl" tvg-name="|NL| NPO EXTRA 1 HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORT.png" group-title="CHANNEL | SPORTS",|NL| NPO EXTRA 1 HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090585.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT GOLF" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-golf-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT GOLF
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/75
+#EXTINF:-1 tvg-id="ziggosportextra2.nl" tvg-name="|NL| NPO EXTRA 2 HD" tvg-logo="http://logo.ottcst.info/ZIGGOSPORT.png" group-title="CHANNEL | SPORTS",|NL| NPO EXTRA 2 HD
 #EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090584.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT SELECT" tvg-logo="http://www.logolarimiz.com/europa/netherlands/ziggo-sport-select-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT SELECT
-#EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090582.m3u8
-#EXTINF:-1 tvg-id="" tvg-name="ZIGGO SPORT VOETBAL" tvg-logo="http://www.logolarimiz.com/europa//netherlands/ziggo-sport-voetbal-nl.png" group-title="CHANNEL | SPORTS",ZIGGO SPORT VOETBAL
-#EXTGRP:CHANNEL | SPORTS
-http://45.159.94.49:8080/live/Z4tVVLRpNf/2tXDtxxjbB/1090580.m3u8
+http://fikoltv.ottc.pro:80/IIML8BORNU/2T48AVSPDU/74
 #EXTINF:-1 tvg-id="TSN 1" tvg-logo="https://i.pinimg.com/736x/3f/1e/92/3f1e92b59126df08f0fd2ee3d88c07f2.jpg" group-title="CHANNEL | SPORTS",TSN 1
 #EXTGRP:CHANNEL | SPORTS
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
