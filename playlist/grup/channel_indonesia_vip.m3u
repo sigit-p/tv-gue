@@ -13,8 +13,8 @@ https://live.cnbcindonesia.com/trans7/smil:trans7.smil/playlist.m3u8
 https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 #EXTINF:-1 xui-id="3" tvg-id="" tvg-name="INDOSIAR" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-phjaE0bkXev_5r5JXMb8X.png" group-title="CHANNEL | INDONESIA VIP",INDOSIAR
 #EXTGRP:CHANNEL | INDONESIA VIP
-#EXTVLCOPT:http-user-agent=Oxygen TV/5.9 (Linux;Android 10) ExoPlayerLib/2.12.2
-https://kitasaudara.my.id/o2.m3u8?id=indosiar
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://astatv.karaa.web.id/api/s/1053.m3u8
 #EXTINF:-1 xui-id="4" tvg-id="" tvg-name="SCTV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-4KMZzWvWuJmtUXX_Pykft.png" group-title="CHANNEL | INDONESIA VIP",SCTV
 #EXTGRP:CHANNEL | INDONESIA VIP
 #KODIPROP:inputstream.adaptive.license_type=clearkey

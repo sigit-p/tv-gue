@@ -38,11 +38,8 @@ https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=204
 https://pull.daaiplus.com/live-DAAIPLUS/live-DAAIPLUS_HD.m3u8
 #EXTINF:-1 tvg-id="Sctv  Ott Nav" tvg-name="Sctv  Ott Nav - Server 1" tvg-logo="https://iptvsystem.my.id/img/sctv.png" group-title="CHANNEL | INDONESIA",SCTV V+
 #EXTGRP:CHANNEL | INDONESIA
-#KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
-#KODIPROP:inputstream.adaptive.license_key=https://qtv.my.id/vplus/vplusid.mpd?url=EG_d2tjypxxy769fn&id=e930be336fed49e6b26a7554e113f7a4&ch=0008&type=drm
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/137.0.0.0 Mobile Safari/537.36
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://d3b0v7fggu5zwm.cloudfront.net/out/v1/9e9aba7068ca4c7f8a73381bef5f8742/index.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://astatv.karaa.web.id/api/s/871.m3u8
 #EXTINF:-1 tvg-logo="https://iptvsystem.my.id/img/RCTI.png" tvg-id="itzplay.id" group-title="CHANNEL | INDONESIA",RCTI
 #EXTGRP:CHANNEL | INDONESIA
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
@@ -166,9 +163,5 @@ https://dsgtq5sngxkde.cloudfront.net/bloomberg/index.m3u8
 https://kitasaudara.my.id/o2.m3u8?id=indosiar
 #EXTINF:-1 tvg-id="indosiar" group-title="CHANNEL | INDONESIA" tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/indosiar.png", INDOSIAR
 #EXTGRP:CHANNEL | INDONESIA
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.license_type=org.w3.clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://sports.inisemar.my.id/ck.php?id=indosiar
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleCoreMedia/537.36 (KHTML, like Gecko) Chrome/109.0.0.0 Safari/537.36
-https://vidsemar.pages.dev/terraluna3/205.mpd
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://astatv.karaa.web.id/api/s/1053.m3u8
