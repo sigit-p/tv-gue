@@ -43,6 +43,10 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-masr-2/754931856515075b0a
 #EXTGRP:CHANNEL | ENTERTAINMENT
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/127.0.6533.103 Mobile Safari/537.36
 https://mcothd-streaming-edge-cdn.mcot.net/tencentmcot/smil:tencentmcot.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/736x/1d/8b/05/1d8b05f1d56f4502e0545d457dfc473d.jpg" group-title="CHANNEL | ENTERTAINMENT",CHANNEL8 TH
+#EXTGRP:CHANNEL | ENTERTAINMENT
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 14; K) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/127.0.6533.103 Mobile Safari/537.36
+https://cdn-th-vip.livestreaming.in.th/ch8/ch8/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/40/00/c3/4000c3a554dcd4c1ad19133cdbc83a3d.jpg" group-title="CHANNEL | ENTERTAINMENT",NBS
 #EXTGRP:CHANNEL | ENTERTAINMENT
 https://media.joycorp.co.kr:4443/live/live_720p/playlist.m3u8
@@ -160,6 +164,10 @@ https://stream8.cinerama.uz/1448/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/rodjatv.png" group-title="CHANNEL | FIRSTMEDIA",RODJA TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://rodjatv.com/rodjatv/live.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/surautv.png" group-title="CHANNEL | FIRSTMEDIA",SURAU TV
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+https://flv.intechmedia.net/live/ch3.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/tv9nu.png" group-title="CHANNEL | FIRSTMEDIA",TV 9
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
@@ -636,6 +644,10 @@ https://stream.skynewsarabia.com/hls/sna.m3u8
 https://khano.nng.cloudns.us/live/m3u8/ns/0a8c23a12b66e1b.m3u8
 
 # ==================== CHANNEL | RELIGI ====================
+#EXTINF:-1 tvg-id="Muhammadiyah TV" tvg-name="Muhammadiyah TV" tvg-logo="https://warningfm.github.io/v3/img/evrRgFH.png?v=1.0.0.1" group-title="CHANNEL | RELIGI", TV MU
+#EXTGRP:CHANNEL | RELIGI
+#EXTVLCOPT:http-user-agent=ExoPlayer/2.19.1 (Linux;Android 15.0.0;) ExoPlayerLib/2.19.1
+https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="TV9.NU.id" group-title="CHANNEL | RELIGI" ch-number="29" tvg-logo="https://www.visionplus.id/images/repository/601/601-LOGO-m.png",TV9
 #EXTGRP:CHANNEL | RELIGI
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
@@ -887,3 +899,6 @@ https://dtacmuar-my.sharepoint.com/personal/mubi1_dtacmuar_onmicrosoft_com/_layo
 #EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/9GBhzXMFjgcZ3FdR9w3bUMMTps5.jpg" group-title="VOD FILM SERIES",The Marvels (2023)
 #EXTGRP:VOD FILM SERIES
 https://dtacmuar-my.sharepoint.com/personal/mubi2_dtacmuar_onmicrosoft_com/_layouts/15/download.aspx?share=EZsU2aGpZc5Bhe07RBqI7NoBoY4iWSwWCx7nGXgU-kwXBQ
+#EXTINF:-1 type="movie" tvg-logo="https://image.tmdb.org/t/p/w1280/NNxYkU70HPurnNCSiCjYAmacwm.jpg" group-title="VOD FILM SERIES",Mission Impossible 7 Dead Reckoning Part One (2023)
+#EXTGRP:VOD FILM SERIES
+https://dtacmuar-my.sharepoint.com/personal/sitamil_dtacmuar_onmicrosoft_com/_layouts/15/download.aspx?share=EbxvKpEsif5ErT7iCyJhNmgBQLw2o7ceQx48_vjOd8vD3A
