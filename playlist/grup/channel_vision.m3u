@@ -221,7 +221,7 @@ https://dsgtq5sngxkde.cloudfront.net/hitsnow/index.m3u8
 #EXTGRP:CHANNEL | VISION+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
 #EXTVLCOPT:http-referrer=https://www.rctiplus.com/
-https://dsgtq5sngxkde.cloudfront.net/ftv/index.m3u8
+https://dsgtq5sngxkde.cloudfront.net/formosa/index.m3u8
 #EXTINF:-1 tvg-id="70" tvg-logo="https://www.visionplus.id/images/repository/548/604548-LOGO-m.png" group-title="CHANNEL | VISION+",SET
 #EXTGRP:CHANNEL | VISION+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -295,8 +295,8 @@ https://dsgtq5sngxkde.cloudfront.net/xingkong/index.m3u8
 #EXTINF:-1 tvg-id="159" tvg-logo="https://www.visionplus.id/images/repository/683/683-LOGO-m.png" group-title="CHANNEL | VISION+",Dragon TV
 #EXTGRP:CHANNEL | VISION+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-#EXTVLCOPT:http-referrer=https://www.visionplus.id/
-https://proxy-v.rctiplus.id/live/ios/shanghai/index.m3u8
+#EXTVLCOPT:http-referrer=https://www.rctiplus.com/
+https://dsgtq5sngxkde.cloudfront.net/shanghai/index.m3u8
 #EXTINF:-1 tvg-id="160" tvg-logo="https://www.visionplus.id/images/repository/853/853-LOGO-m.png" group-title="CHANNEL | VISION+",Hunan TV
 #EXTGRP:CHANNEL | VISION+
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
