@@ -8,11 +8,11 @@ https://stream-node2.rri.co.id/streaming/21/9221/rritjpinangpro1.mp3#.3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/sctv.png" group-title="CHANNEL | FIRSTMEDIA",SCTV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://astatv.karaa.web.id/api/s/871.m3u8
+https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
 #EXTINF:-1 track-selection="video:best" tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/indosiar.png" group-title="CHANNEL | FIRSTMEDIA",INDOSIAR
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://astatv.karaa.web.id/api/s/1053.m3u8
+https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/moji.png" group-title="CHANNEL | FIRSTMEDIA",Moji
 #EXTGRP:CHANNEL | FIRSTMEDIA
 #EXTVLCOPT:http-user-agent=ExoPlayerDemo/2.15.1 (Linux; Android 13) ExoPlayerLib/2.15.1

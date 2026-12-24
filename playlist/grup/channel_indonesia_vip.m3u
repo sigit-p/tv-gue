@@ -14,14 +14,11 @@ https://live.cnbcindonesia.com/transtv/smil:transtv.smil/playlist.m3u8
 #EXTINF:-1 xui-id="3" tvg-id="" tvg-name="INDOSIAR" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-phjaE0bkXev_5r5JXMb8X.png" group-title="CHANNEL | INDONESIA VIP",INDOSIAR
 #EXTGRP:CHANNEL | INDONESIA VIP
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
-https://astatv.karaa.web.id/api/s/1053.m3u8
+https://op-group1-densxvisionhd-1.dens.tv/h/h0235/index.m3u8
 #EXTINF:-1 xui-id="4" tvg-id="" tvg-name="SCTV" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG_-4KMZzWvWuJmtUXX_Pykft.png" group-title="CHANNEL | INDONESIA VIP",SCTV
 #EXTGRP:CHANNEL | INDONESIA VIP
-#KODIPROP:inputstream.adaptive.license_type=clearkey
-#KODIPROP:inputstream.adaptive.license_key=https://ck-pidio-auto.shiokambing75.workers.dev/
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-#EXTVLCOPT:http-referrer=https://m.vidio.com/
-https://bintangstreaming.my.id/forsat23/podi1.php/.mpd?id=204
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
+https://op-group1-densxvisionhd-1.dens.tv/h/h0217/index.m3u8
 #EXTINF:-1 xui-id="5" tvg-id="" tvg-name="RCTI" tvg-logo="http://spmid.pw:80/images/JINxDjeXVgNDONUMwYmo3uwjsLDDiQ4pLXl_wRhlG__fdkYCzWlCl3ZXPmfrnH6P.png" group-title="CHANNEL | INDONESIA VIP",RCTI
 #EXTGRP:CHANNEL | INDONESIA VIP
 #KODIPROP:inputstream.adaptive.license_type=com.widevine.alpha
