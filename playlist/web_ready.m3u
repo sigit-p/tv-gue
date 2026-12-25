@@ -377,9 +377,6 @@ https://d1sq2slp9afh7o.cloudfront.net/smil:snap/chunklist_b2596000_slENG.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/74/00/39/74003970912407ba7413996efea961ab.jpg" group-title="CHANNEL | MOVIES", MOVIE SPHERE
 #EXTGRP:CHANNEL | MOVIES
 https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/c7/4e/f2/c74ef24d62e7b57011e78eb48a128863.jpg" group-title="CHANNEL | MOVIES",MYTIME MOVIE
-#EXTGRP:CHANNEL | MOVIES
-https://mytimeuk-rakuten-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/44/8c/46/448c469c8fa16baeec0cfa359e7ddcdc.jpg" group-title="CHANNEL | MOVIES",Movie Music
 #EXTGRP:CHANNEL | MOVIES
 https://lotus.stingray.com/manifest/cmusic-cme004-montreal/samsungtvplus/dee3e3af-2706-3e77-a952-91b99f6d1819/3291200/manifest.m3u8
@@ -442,6 +439,9 @@ https://qwest-jazz-plex.amagi.tv/480p-cc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/0a/bb/68/0abb686367050be889ae561c802ab999.jpg" group-title="CHANNEL | MUSIC",SPIN
 #EXTGRP:CHANNEL | MUSIC
 https://bec-spin-1-us.plex.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/2d/3b/79/2d3b793e97082e00f96277bafb9d72b6.jpg" group-title="CHANNEL | MUSIC",CMC
+#EXTGRP:CHANNEL | MUSIC
+https://cmc-ono.amagi.tv/playlist720_p.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/11/72/2d/11722d719ce9b01523d5c37f2f5752c1.jpg", 4KURD
 #EXTGRP:CHANNEL | MUSIC
 https://4kuhls.persiana.live/hls/stream.m3u8
