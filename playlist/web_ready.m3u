@@ -218,6 +218,9 @@ https://op-flashcon-digdayahd-1.dens.tv/h/h40/01.m3u8
 #EXTGRP:CHANNEL | INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64; rv:109.0) Gecko/20100101 Firefox/117.0
 https://op-flashcon-digdayahd-1.dens.tv/h/h12/01.m3u8
+#EXTINF:-1 tvg-logo="https://warningfm.github.io/v3/img/OzEYGDL.png?v=1.0.0.1" group-title="CHANNEL | INDONESIA" tvg-id="IndonesianaTV.id" tvg-name="03. TV Nasional 2", Indonesiana TV
+#EXTGRP:CHANNEL | INDONESIA
+https://tvstreamcast.com/indonesiana.m3u8
 #EXTINF:-1 tvg-id="indosiar" group-title="CHANNEL | INDONESIA" tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/indosiar.png", INDOSIAR
 #EXTGRP:CHANNEL | INDONESIA
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64)
@@ -406,9 +409,6 @@ https://mhz-samsung-linear-ca.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/f4/da/e7/f4dae73a83285c760172bfbde4654fd9.jpg", TRACE LATINA
 #EXTGRP:CHANNEL | MUSIC
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01131-tracetv-tracelatinaes-samsungspain/playlist.m3u8
-#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/43/ee/a7/43eea7b93ffa7b7283ccf568b2b4d41a.jpg", AFN MUSIC
-#EXTGRP:CHANNEL | MUSIC
-https://bozztv.com/1gbw5/tintv2/tintv2/chunklist.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/97/64/d1/9764d1251448d7bceae6cf50e6ef81ed.jpg",PERSIANA MUSIC
 #EXTGRP:CHANNEL | MUSIC
 https://musichls.persiana.live/hls/stream.m3u8
@@ -418,6 +418,9 @@ https://sonhls.persiana.live/hls/stream.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/fa/a5/38/faa5382f0ca3709511de696a8b9b9120.jpg",SPIRIT TV
 #EXTGRP:CHANNEL | MUSIC
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/5b/3c/d0/5b3cd0a78980bafefbcc7d7b9524e47a.jpg",Шансон ТВ
+#EXTGRP:CHANNEL | MUSIC
+https://hls-shansontv.cdnvideo.ru/shansontv/shansontv-sd.smil/playlist.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/76/18/30/76183038b235b1f9b132772967c8bc41.jpg",KPOP TV
 #EXTGRP:CHANNEL | MUSIC
 https://live.24hrkpop.com/hls/3/stream.m3u8
@@ -627,6 +630,9 @@ https://e.siar.us/live/tvmu.m3u8
 #EXTINF:-1 tvg-id="TV9.NU.id" group-title="CHANNEL | RELIGI" ch-number="29" tvg-logo="https://www.visionplus.id/images/repository/601/601-LOGO-m.png",TV9
 #EXTGRP:CHANNEL | RELIGI
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
+#EXTINF:-1 group-title="CHANNEL | RELIGI"group-title="CHANNEL | RELIGI" tvg-logo="https://lh3.googleusercontent.com/Oy34Zw8c0-OZJkTq7f21MRvEkUBPGG11tWK83pR4BxhV55SbTXj8Tbvnz43ZeJZVeg", Tawaf TV
+#EXTGRP:CHANNEL | RELIGI
+https://tvstreamcast.com/tawaftv.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/whs4030/Logo/refs/heads/main/SurauTV.png" group-title="CHANNEL | RELIGI",Surau TV
 #EXTGRP:CHANNEL | RELIGI
 https://wahyu1ptv.pages.dev/SurauTV-HD.m3u8
