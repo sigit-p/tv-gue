@@ -148,10 +148,6 @@ https://stream8.cinerama.uz/1448/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/rodjatv.png" group-title="CHANNEL | FIRSTMEDIA",RODJA TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://rodjatv.com/rodjatv/live.m3u8
-#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/surautv.png" group-title="CHANNEL | FIRSTMEDIA",SURAU TV
-#EXTGRP:CHANNEL | FIRSTMEDIA
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
-https://flv.intechmedia.net/live/ch3.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/tv9nu.png" group-title="CHANNEL | FIRSTMEDIA",TV 9
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
@@ -529,24 +525,12 @@ https://lotus.stingray.com/manifest/ose-133ads-montreal/samsungtvplus/master.m3u
 #EXTINF:-1 tvg-id="NOW ROCKS" tvg-name="NOW ROCKS" tvg-logo="https://images.pluto.tv/channels/6568a78d635c3c0008765f41/colorLogoPNG.png" group-title="CHANNEL | MUSIC",NOW ROCK
 #EXTGRP:CHANNEL | MUSIC
 https://amg01076-amg01076c3-mytvsuper-apac-7835.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s-mytvsuperapac/playlist.m3u8?ads.did=&ads.dnt=0&ads.us_privacy=0&ads.app_domain=&ads.app_name=myTV%20SUPER
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/US39000038W_20241125T235002SQUARE.png" group-title="CHANNEL | MUSIC", K-POP by CJ ENM
-#EXTGRP:CHANNEL | MUSIC
-https://jmp2.uk/stvp-US39000038W
 #EXTINF:-1 tvg-id="mic" tvg-name="Music Information Channel" tvg-logo="https://cdn4.mbahnunungonline.net/img/r0SVEF9.png?v=1.0.0.1" group-title="CHANNEL | MUSIC", MIC
 #EXTGRP:CHANNEL | MUSIC
 https://mic.siar.us/mic/live/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB320000647_20240702T044851SQUARE.png" group-title="CHANNEL | MUSIC", XITE 80s Flashback
 #EXTGRP:CHANNEL | MUSIC
 https://jmp2.uk/stvp-USBB320000647
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB3200007AK_20240702T044853SQUARE.png" group-title="CHANNEL | MUSIC", XITE 90s Throwback
-#EXTGRP:CHANNEL | MUSIC
-https://jmp2.uk/stvp-USBB3200007AK
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD350003932_20250121T101057SQUARE.png" group-title="CHANNEL | MUSIC", XITE Celebrates
-#EXTGRP:CHANNEL | MUSIC
-https://jmp2.uk/stvp-USBD350003932
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3300004RH_20241105T024203SQUARE.png" group-title="CHANNEL | MUSIC", XITE Hits
-#EXTGRP:CHANNEL | MUSIC
-https://jmp2.uk/stvp-USBD3300004RH
 #EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBB2300004KV_20240716T002654SQUARE.png" group-title="CHANNEL | MUSIC", XITE Rock x Metal
 #EXTGRP:CHANNEL | MUSIC
 https://jmp2.uk/stvp-USBB2300004KV
@@ -562,9 +546,6 @@ https://jmp2.uk/stvp-GBBD2300001C0
 #EXTINF:-1 tvg-logo="https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/GBBC19000017V_20250107T025833SQUARE.png" group-title="CHANNEL | MUSIC", Vevo Pop
 #EXTGRP:CHANNEL | MUSIC
 https://jmp2.uk/stvp-GBBC19000017V
-#EXTINF:-1 tvg-logo="https://tvpnlogopus.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/USBD3000145P_20250602T231528SQUARE.png" group-title="CHANNEL | MUSIC", Vevo Rock
-#EXTGRP:CHANNEL | MUSIC
-https://jmp2.uk/stvp-USBD3000145P
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-id="StingrayClassica.ca" tvg-logo="https://i.imgur.com/nh1k5RC.png" ,Stingray Classica
 #EXTGRP:CHANNEL | MUSIC
 https://lotus.stingray.com/manifest/classica-cla008-montreal/samsungtvplus/master.m3u8
