@@ -148,6 +148,10 @@ https://stream8.cinerama.uz/1448/playlist.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/rodjatv.png" group-title="CHANNEL | FIRSTMEDIA",RODJA TV
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://rodjatv.com/rodjatv/live.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/surautv.png" group-title="CHANNEL | FIRSTMEDIA",SURAU TV
+#EXTGRP:CHANNEL | FIRSTMEDIA
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36
+https://flv.intechmedia.net/live/ch3.m3u8
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/Iqbalbala/CHANNEL/refs/heads/main/tv9nu.png" group-title="CHANNEL | FIRSTMEDIA",TV 9
 #EXTGRP:CHANNEL | FIRSTMEDIA
 https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
@@ -438,6 +442,9 @@ https://qwest-jazz-plex.amagi.tv/480p-cc/index.m3u8
 #EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/0a/bb/68/0abb686367050be889ae561c802ab999.jpg" group-title="CHANNEL | MUSIC",SPIN
 #EXTGRP:CHANNEL | MUSIC
 https://bec-spin-1-us.plex.wurl.tv/3000.m3u8
+#EXTINF:-1 tvg-logo="https://i.pinimg.com/236x/2d/3b/79/2d3b793e97082e00f96277bafb9d72b6.jpg" group-title="CHANNEL | MUSIC",CMC
+#EXTGRP:CHANNEL | MUSIC
+https://cmc-ono.amagi.tv/playlist720_p.m3u8
 #EXTINF:-1 group-title="CHANNEL | MUSIC" tvg-logo="https://i.pinimg.com/236x/11/72/2d/11722d719ce9b01523d5c37f2f5752c1.jpg", 4KURD
 #EXTGRP:CHANNEL | MUSIC
 https://4kuhls.persiana.live/hls/stream.m3u8
